@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Para o Amor da Minha Vida</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+text-align:center;
+background: linear-gradient(270deg,#ffd6e7,#ffe6f2,#fff0f6);
+background-size:600% 600%;
+animation:fundo 10s ease infinite;
+}
+@keyframes fundo{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+#botao{
+padding:15px 30px;
+font-size:22px;
+border:none;
+border-radius:15px;
+background:#ff4d88;
+color:white;
+cursor:pointer;
+box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+#carta{
+display:none;
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+max-width:700px;
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 0 30px rgba(0,0,0,0.2);
+line-height:1.6;
+font-size:18px;
+}
+.lirio{
+position:absolute;
+top:-50px;
+width:40px;
+animation:cair linear infinite;
+}
+@keyframes cair{
+0%{transform:translateY(-50px);}
+100%{transform:translateY(110vh);}
+}
+</style>
+</head>
+
+<body>
+
+<button id="botao" onclick="abrir()">Clique aqui amor ❤️</button>
+
+<div id="carta">
+<h2>Feliz Dia das Mulheres 💐</h2>
+<p id="tempo"></p>
+
+<p>
+Amor, dia das mulheres deveria ser comemorado todo dia. Na real, eu acho que todas as mulheres deveriam ter respeito do namorado e de todos os homens, né amor? Hoje é um dia muito importante para vocês e eu queria te entregar cinquenta mil flores nesse momento.
+</p>
+
+<p>
+Amor, mas eu também queria agradecer à minha sogra por ter me presenteado com essa mulher linda, incrível, inteligente e importante na minha vida. Amor, sem você eu não seria nada. Obrigado por ter me salvado e por me fazer o cara mais feliz desse mundo todo!
+</p>
+
+<p>
+Eu acho que nem livros, textos, falas, momentos e sei lá o quê iriam descrever o quanto eu sou feliz com você.. você é gostosa pra caramba meu amor, delícia demais, gata demais, perfeita, linda 🤤
+</p>
+
+<p>
+Você é perfeita dos pés à cabeça, até a sola do seu pé preto é linda, amor. Eu não vejo a hora de ter uma casinha com você, nossos filhos animais e filhos humanos.
+</p>
+
+<p>
+Amor, obrigado por tudo que você fez/faz na minha vida, saiba que você sempre vai ser o meu grande amor. Você é o amor da minha vida, minha mulher incrível, minha bebezona maravilhosa.
+</p>
+
+<p>
+Saiba que eu sou completamente em você, nos seus cachos e principalmente nos seus olhos, espero ver logo eles olhando pra mim, essa distância tá me deixando louco, <b>querofudercntglogoamor</b>.
+</p>
+
+<p>
+Vida, obrigado por tudo meu amor, você é incrível, gentil, educada, linda, perfeita, inteligente e uau 🤤🤤🤤🤤🤤🤤. Conta comigo sempre, minha bebê, saiba que comigo você pode contar sempre, e estarei contigo em momentos bons e nos ruins também.
+</p>
+
+<p>
+Eu te amo, minha esposa linda. ❤️
+</p>
+</div>
+
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/aqJXQ8n5Q3M?autoplay=1&loop=1&playlist=aqJXQ8n5Q3M"
+frameborder="0"
+allow="autoplay">
+</iframe>
+
+<script>
+function abrir(){
+document.getElementById("botao").style.display="none";
+document.getElementById("carta").style.display="block";
+}
+
+function criarLirio(){
+const lirio=document.createElement("img");
+lirio.src="https://upload.wikimedia.org/wikipedia/commons/3/36/Lilium_candidum_Madonna_lily.jpg";
+lirio.className="lirio";
+lirio.style.left=Math.random()*100+"vw";
+lirio.style.animationDuration=(4+Math.random()*6)+"s";
+document.body.appendChild(lirio);
+setTimeout(()=>{lirio.remove()},10000);
+}
+setInterval(criarLirio,500);
+
+function criarCoracao(){
+const coracao=document.createElement("div");
+coracao.innerHTML="❤️";
+coracao.style.position="absolute";
+coracao.style.left=Math.random()*100+"vw";
+coracao.style.top="-20px";
+coracao.style.fontSize="20px";
+coracao.style.animation="cair 6s linear";
+document.body.appendChild(coracao);
+setTimeout(()=>{coracao.remove()},6000);
+}
+setInterval(criarCoracao,800);
+
+const inicio = new Date("2024-01-01");
+function atualizarTempo(){
+const agora = new Date();
+const diff = agora - inicio;
+const dias = Math.floor(diff/(1000*60*60*24));
+document.getElementById("tempo").innerHTML =
+"Te amando há " + dias + " dias ❤️";
+}
+setInterval(atualizarTempo,1000);
+</script>
+
+</body>
+</html>
